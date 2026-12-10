@@ -1,110 +1,102 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" width="100%" alt="Pablo Valencia — Software, systems and intelligent tools.">
-</picture>
-
+<h1 align="center">Pablo Valencia</h1>
 <p align="center">
-  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#engineering-interests">Engineering</a> &nbsp;·&nbsp;
-  <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
-  <a href="https://github.com/PabloValencia14?tab=repositories">All repositories</a>
+  Computer Engineering student · native apps · systems · local-first software · applied AI
 </p>
 
-## About me
+<p align="center">
+  I like building software that feels practical, understandable and genuinely useful:
+  desktop and mobile apps, document workflows, voice tooling, systems work and AI-assisted tools.
+</p>
 
-I'm a **Computer Engineering student at the University of Córdoba (Spain)** with a background in systems and network administration. I enjoy working across the stack, from native desktop and mobile experiences to the infrastructure and intelligent systems behind them.
+---
 
-I am particularly interested in software that gives users control over their data, makes complex workflows feel simple, and balances thoughtful interfaces with sound engineering.
+## GitHub at a glance
 
-## Selected projects
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://doodlebug.tarinagarwal.in/api/card/stats?username=PabloValencia14&amp;theme=midnight">
+    <source media="(prefers-color-scheme: light)" srcset="https://doodlebug.tarinagarwal.in/api/card/stats?username=PabloValencia14&amp;theme=paper">
+    <img alt="GitHub statistics" src="https://doodlebug.tarinagarwal.in/api/card/stats?username=PabloValencia14&amp;theme=paper">
+  </picture>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://doodlebug.tarinagarwal.in/api/card/streak?username=PabloValencia14&amp;theme=midnight">
+    <source media="(prefers-color-scheme: light)" srcset="https://doodlebug.tarinagarwal.in/api/card/streak?username=PabloValencia14&amp;theme=paper">
+    <img alt="Contribution streak" src="https://doodlebug.tarinagarwal.in/api/card/streak?username=PabloValencia14&amp;theme=paper">
+  </picture>
+</p>
 
-<sub>01 / VOICE &amp; PRODUCTIVITY</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://doodlebug.tarinagarwal.in/api/card/langs?username=PabloValencia14&amp;theme=midnight">
+    <source media="(prefers-color-scheme: light)" srcset="https://doodlebug.tarinagarwal.in/api/card/langs?username=PabloValencia14&amp;theme=paper">
+    <img alt="Top languages" src="https://doodlebug.tarinagarwal.in/api/card/langs?username=PabloValencia14&amp;theme=paper">
+  </picture>
+</p>
 
-### [Flow](https://github.com/PabloValencia14/flow)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://doodlebug.tarinagarwal.in/api/card/graph?username=PabloValencia14&amp;theme=midnight">
+    <source media="(prefers-color-scheme: light)" srcset="https://doodlebug.tarinagarwal.in/api/card/graph?username=PabloValencia14&amp;theme=paper">
+    <img alt="Contribution activity graph" src="https://doodlebug.tarinagarwal.in/api/card/graph?username=PabloValencia14&amp;theme=paper">
+  </picture>
+</p>
 
-Voice-first productivity for Windows and Android. Context-aware dictation, meeting transcription, optional local inference and device synchronization.
+---
 
-`Rust` · `Whisper` · `Ollama`
+## What I build
 
-[Source code](https://github.com/PabloValencia14/flow) · [Releases](https://github.com/PabloValencia14/flow/releases)
+### Core projects
 
-</td>
-<td width="50%" valign="top">
+- **[Flow](https://github.com/PabloValencia14/flow)**  
+  Voice-first productivity for Windows and Android: dictation, transcription, context-aware correction and local-first workflows.
 
-<sub>02 / READING &amp; RESEARCH</sub>
+- **[Axiom](https://github.com/PabloValencia14/Axiom)**  
+  Android document reader and library with annotation, OCR, PDF tools and scientific-paper oriented workflows.
 
-### [Axiom](https://github.com/PabloValencia14/Axiom)
+- **[Paper](https://github.com/PabloValencia14/paper)**  
+  A reading workspace for PDFs focused on active reading, notes and preserving the original document.
 
-An Android document library and reader with stylus annotation, PDF tools, OCR and citation-aware scientific paper discovery.
+- **[Pliegue](https://github.com/PabloValencia14/Pliegue)**  
+  A tablet-first personal newspaper with editorial layout, native reading and curated feeds.
 
-`Android` · `Kotlin` · `Compose`
+- **[Jornada](https://github.com/PabloValencia14/Jornada)**  
+  Offline Android time-tracking app with schedules, corrections and Excel export.
 
-[Source code](https://github.com/PabloValencia14/Axiom) · [Releases](https://github.com/PabloValencia14/Axiom/releases)
+---
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Areas I enjoy
 
-<sub>03 / DOCUMENT WORKFLOWS</sub>
+- **Native software** for desktop and mobile
+- **Local-first design** and user control over data
+- **Systems & infrastructure**, especially practical tooling
+- **Applied AI**, speech tooling and agent workflows
+- **Clear interfaces** that make complex things feel simple
 
-### [Paper](https://github.com/PabloValencia14/paper)
+---
 
-A cross-platform PDF workspace for active reading, annotations and notes, designed to preserve the original document.
+## Also exploring
 
-`Android` · `Windows` · `PDFBox`
+- **[WacOS](https://github.com/PabloValencia14/WacOS)** — native Windows desktop customization in Rust
+- **[T3 Code](https://github.com/PabloValencia14/t3code)** — tooling around coding agents and orchestration
 
-[Source code](https://github.com/PabloValencia14/paper) · [Releases](https://github.com/PabloValencia14/paper/releases)
+> These are fork-based explorations of existing open-source projects alongside my own work.
 
-</td>
-<td width="50%" valign="top">
-
-<sub>04 / EDITORIAL DESIGN</sub>
-
-### [Pliegue](https://github.com/PabloValencia14/Pliegue)
-
-A tablet-first personal newspaper with a multi-column layout, native article reading and curated RSS and Atom feeds.
-
-`Android` · `RSS` · `UI design`
-
-[Source code](https://github.com/PabloValencia14/Pliegue) · [Releases](https://github.com/PabloValencia14/Pliegue/releases)
-
-</td>
-</tr>
-</table>
-
-**Also building:** [Jornada](https://github.com/PabloValencia14/Jornada) — an offline Android time-tracking application with work schedules, correction history and Excel exports.
-
-**Open-source explorations:** [WacOS](https://github.com/PabloValencia14/WacOS) — native Windows desktop customization in Rust · [T3 Code](https://github.com/PabloValencia14/t3code) — orchestration and control interfaces for coding agents. Both links point to my forks of existing projects.
-
-## Engineering interests
-
-| Area | Focus |
-| :--- | :--- |
-| **Software architecture** | Modular systems, native applications, interoperability and maintainability |
-| **Applied AI** | Agent orchestration, local inference, speech recognition and developer tooling |
-| **Systems & infrastructure** | Linux, Windows, networking, automation and self-hosted services |
-| **Product engineering** | Interface design, accessible workflows, local-first storage and user control |
+---
 
 ## Toolbox
 
-**Languages** &nbsp; Rust · Kotlin · C · C++ · C# · Python
-
-**Platforms & frameworks** &nbsp; Android · Jetpack Compose · Windows · Linux
-
-**Infrastructure & tooling** &nbsp; Git · GitHub Actions · Docker · SSH · Networking
-
-**AI tooling** &nbsp; Whisper · Ollama · Agent-based development
+**Languages:** Rust · Kotlin · C · C++ · C# · Python  
+**Platforms:** Android · Windows · Linux  
+**Interests:** Networking · automation · productivity tools · AI workflows
 
 ---
 
 <p align="center">
-  <sub>BUILD WITH INTENT &nbsp;/&nbsp; KEEP IT USEFUL &nbsp;/&nbsp; KEEP IT UNDERSTANDABLE</sub>
+  <a href="https://github.com/PabloValencia14?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/PabloValencia14?tab=overview">Activity</a>
   <br>
-  <a href="https://github.com/PabloValencia14?tab=overview">GitHub activity</a> · <a href="https://github.com/PabloValencia14?tab=repositories">Explore my code</a>
+  <sub>Hand-drawn statistics by <a href="https://github.com/tarinagarwal/Doodlebug">Doodlebug</a></sub>
 </p>
