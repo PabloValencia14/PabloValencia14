@@ -6,13 +6,13 @@
   <img src="https://doodlebug.tarinagarwal.in/api/card/banner?name=Pablo%20Valencia&amp;text=From%20low-level%20systems%20to%20intelligent%20software&amp;subtitle=Computer%20Science%20%C2%B7%20Computer%20Engineering%20%C2%B7%20Systems%20%26%20AI&amp;icons=code%2Cbolt%2Csparkle&amp;theme=paper" alt="Pablo Valencia — from low-level systems to intelligent software" width="100%">
 </picture>
 
-<a href="#education--academic-focus">Education</a> · <a href="#research--engineering-interests">Interests</a> · <a href="#selected-work">Projects</a> · <a href="#github-activity">Activity</a>
+<a href="#education--academic-focus">Education</a> · <a href="#research-experience">Research</a> · <a href="#research--engineering-interests">Interests</a> · <a href="#selected-work">Projects</a> · <a href="#github-activity">Activity</a>
 
 </div>
 
 ## A little about me
 
-I'm a Computer Engineering undergraduate at the **University of Córdoba, Spain**, pursuing both **Computer Science (Computación)** and **Computer Engineering (Ingeniería de Computadores)**, with a prior qualification in systems and network administration.
+I'm a Computer Engineering undergraduate at the **University of Córdoba, Spain**, pursuing both **Computer Science (Computación)** and **Computer Engineering (Ingeniería de Computadores)**, with a prior qualification in systems and network administration. I also collaborate as an undergraduate student with the **[HUMAINS Research Group (TIC-280)](https://www.uco.es/humains/)** at the University of Córdoba.
 
 I like understanding how things work across the computing stack: from processors, operating systems and networks to algorithms, intelligent agents and the applications people interact with. I build native and local-first tools and experiment with AI systems, paying particular attention to architecture, performance, privacy and usability.
 
@@ -55,6 +55,17 @@ I like understanding how things work across the computing stack: from processors
 
 **Academic foundation:** programming in C/C++, discrete mathematics, logic, probability, computer architecture, operating systems, databases, web development and networking. My completed coursework includes embedded systems and parallel architectures.
 
+## Research experience
+
+**Undergraduate Research Collaborator · [HUMAINS Research Group (TIC-280)](https://www.uco.es/humains/)**  
+University of Córdoba · Current
+
+*Human-Centred Artificial Intelligence Methods, Applications, and Software.*
+
+I collaborate with the research group as an undergraduate student (alumno colaborador). The group focuses on human-centred AI, including explainable AI (XAI), automated machine learning (AutoML), large language models and agent-based systems.
+
+[Research group](https://www.uco.es/humains/en/about.html) · [Research areas](https://www.uco.es/humains/investigacion-lineas.html)
+
 ## Research & engineering interests
 
 | Field | What I want to explore |
@@ -65,7 +76,7 @@ I like understanding how things work across the computing stack: from processors
 | **Networks & security** | Network architecture, routing protocols, system hardening, virtualization and high availability |
 | **Human–computer interaction** | Native desktop and mobile experiences, local-first applications and thoughtful interfaces |
 
-These are areas of ongoing study and experimentation, not a claim of professional research credentials.
+These are areas of ongoing study, research collaboration and experimentation.
 
 ## Selected work
 
