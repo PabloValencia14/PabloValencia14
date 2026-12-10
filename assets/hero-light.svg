@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="286" viewBox="0 0 1040 286" role="img" aria-labelledby="title desc">
+<title id="title">Pablo Valencia — software, systems and intelligent tools</title><desc id="desc">Computer engineering student and developer. Local-first applications, native interfaces and AI systems.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F1F6FA"/><stop offset="1" stop-color="#E0EEF3"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#A9C8D1" stroke-width="0.6" opacity=".35"/></pattern><clipPath id="clip"><rect width="1040" height="286" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1040" height="286" fill="url(#bg)"/><rect x="675" width="365" height="286" fill="url(#grid)"/>
+<path d="M674 0V286M680 48H1040M680 238H1040" stroke="#A9C8D1" stroke-width="1" opacity=".6" fill="none"/>
+<g fill="none" stroke="#A9C8D1" stroke-width="1.3"><path d="M702 144H755V84H825M755 144V204H825M876 84H932V144H994M876 204H932V144M876 144H932"/><rect x="810" y="58" width="82" height="52" rx="10" fill="#E7F1F5"/><rect x="810" y="118" width="82" height="52" rx="10" fill="#E7F1F5"/><rect x="810" y="178" width="82" height="52" rx="10" fill="#E7F1F5"/></g>
+<g fill="#087C79"><circle cx="702" cy="144" r="4"/><circle cx="994" cy="144" r="4"/><circle cx="755" cy="144" r="3"/><circle cx="932" cy="144" r="3"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600" fill="#087C79" text-anchor="middle"><text x="851" y="89">APP</text><text x="851" y="149">CORE</text><text x="851" y="209">DATA</text></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect x="46" y="42" width="7" height="7" rx="2" fill="#087C79"/><text x="64" y="50" font-size="12" letter-spacing="2.1" font-weight="600" fill="#087C79">ENGINEERING / PORTFOLIO</text>
+<text x="44" y="119" font-size="55" font-weight="700" letter-spacing="-2" fill="#162B3A">Pablo Valencia</text>
+<text x="47" y="160" font-size="23" font-weight="500" fill="#162B3A">Software, systems &amp; intelligent tools.</text>
+<text x="48" y="196" font-size="15" fill="#476578">Native experiences · Local-first software · Applied AI</text>
+<path d="M48 224H625" stroke="#A9C8D1"/><text x="48" y="249" font-size="12" font-weight="500" letter-spacing="1.2" fill="#476578">COMPUTER ENGINEERING  /  CÓRDOBA, SPAIN</text></g>
+</g><rect x=".5" y=".5" width="1039" height="285" rx="18" fill="none" stroke="#A9C8D1"/></svg>
